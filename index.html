@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>AKT Logistics | China to Ghana shipping, air &amp; sea · AKT Shipments &amp; Logistics Ltd</title>
+<meta name="description" content="AKT Shipments & Logistics Ltd: China to Ghana air and sea freight, consolidation, container booking and clearance, supplier and RMB payments, factory inspections and repackaging. Track your goods and get a quote on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* AKT Logistics — brand from THEIR WhatsApp Business: team in royal-blue shirts, name "AKTLogistics".
+   Style unique to them: shipping-label / port-signage. Big Shoulders Display (industrial headings) + IBM Plex Sans
+   (text) + IBM Plex Mono (tracking codes, labels). Square stamp buttons, drop-down menu on phones. Light only. */
+:root {
+  --blue: #1546c9; --blue-d: #0d2f8f; --navy: #0b1b3f; --sky: #e8efff; --steel: #f3f5f9;
+  --amber: #ffb300; --ink: #0f172a; --mute: #3b4558; --line: #d5dceb; --paper: #fff; --red: #d6332a;
+  --disp: "Big Shoulders Display", Impact, sans-serif; --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; --mono: "IBM Plex Mono", ui-monospace, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--steel); color: var(--ink); font: 400 17.5px/1.65 var(--sans); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--disp); text-transform: uppercase; letter-spacing: .01em; line-height: .95; margin: 0; color: var(--navy); }
+.demo { background: var(--navy); color: #c8d4f2; font-size: 12.5px; text-align: center; padding: 7px 12px; }
+.tape { height: 10px; background: repeating-linear-gradient(-45deg, var(--amber) 0 14px, var(--navy) 14px 28px); }
+
+/* stamp buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 700 15px/1 var(--sans); text-transform: uppercase; letter-spacing: .06em; padding: 17px 24px; background: var(--blue); color: #fff; border: 2px solid var(--blue); text-decoration: none; cursor: pointer; box-shadow: 5px 5px 0 var(--navy); transition: transform .15s, box-shadow .15s, background .2s; }
+.btn:hover { transform: translate(-2px,-2px); box-shadow: 7px 7px 0 var(--navy); }
+.btn:active { transform: translate(3px,3px); box-shadow: 2px 2px 0 var(--navy); }
+.btn.amber { background: var(--amber); border-color: var(--amber); color: var(--navy); }
+.btn.white { background: #fff; color: var(--navy); border-color: var(--navy); }
+
+/* header */
+header.top { position: sticky; top: 0; z-index: 40; background: #fff; border-bottom: 2px solid var(--navy); }
+header.top .wrap { display: flex; align-items: center; gap: 24px; padding-block: 12px; }
+.logo { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; }
+.logo .mark { width: 46px; height: 46px; background: var(--blue); color: #fff; display: grid; place-items: center; font: 900 22px/1 var(--disp); letter-spacing: .02em; box-shadow: 3px 3px 0 var(--navy); }
+.logo b { display: block; font: 900 26px/.9 var(--disp); color: var(--navy); text-transform: uppercase; }
+.logo small { display: block; font: 600 10.5px/1 var(--mono); color: var(--blue); letter-spacing: .08em; margin-top: 3px; }
+.top nav { display: flex; gap: 24px; font: 600 14.5px/1 var(--sans); }
+.top nav a { text-decoration: none; padding: 6px 0; border-bottom: 2px solid transparent; }
+.top nav a:hover { border-bottom-color: var(--amber); }
+.trackmini { display: flex; border: 2px solid var(--navy); }
+.trackmini input { width: 170px; border: 0; padding: 10px 12px; font: 500 14px/1 var(--mono); }
+.trackmini button { border: 0; background: var(--navy); color: #fff; font: 700 13px/1 var(--sans); text-transform: uppercase; padding: 0 14px; cursor: pointer; }
+.menu-btn { display: none; background: var(--navy); color: #fff; border: 0; padding: 11px 14px; font: 700 13px/1 var(--sans); text-transform: uppercase; letter-spacing: .06em; cursor: pointer; align-items: center; gap: 10px; }
+.menu-btn i { display: grid; gap: 4px; } .menu-btn i b { display: block; width: 18px; height: 2px; background: #fff; }
+.drop { display: none; position: fixed; left: 0; right: 0; z-index: 45; background: #fff; border-bottom: 3px solid var(--navy); box-shadow: 0 20px 40px rgba(11,27,63,.25); }
+.drop.open { display: block; }
+.drop a { display: block; padding: 16px 22px; font: 800 22px/1 var(--disp); text-transform: uppercase; color: var(--navy); text-decoration: none; border-top: 1px solid var(--line); }
+.drop a span { font: 600 12px/1 var(--mono); color: var(--blue); margin-right: 12px; }
+.scrim { display: none; position: fixed; inset: 0; z-index: 35; background: rgba(11,27,63,.45); }
+.scrim.open { display: block; }
+
+/* hero */
+.hero { background: linear-gradient(160deg, #fff 0%, var(--sky) 60%, #d9e4ff 100%); border-bottom: 2px solid var(--navy); position: relative; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 50px; align-items: center; padding-block: 60px 70px; }
+.chip { display: inline-flex; align-items: center; gap: 10px; font: 600 13px/1 var(--mono); background: var(--navy); color: #fff; padding: 9px 12px; letter-spacing: .04em; }
+.chip i { width: 8px; height: 8px; background: #34d27b; border-radius: 50%; box-shadow: 0 0 0 4px rgba(52,210,123,.25); }
+.hero h1 { font-size: clamp(56px, 8.4vw, 118px); margin: 20px 0 18px; }
+.hero h1 span { color: var(--blue); display: block; }
+.hero p { font-size: 19.5px; color: var(--mute); max-width: 42ch; margin: 0 0 30px; }
+.ctas { display: flex; gap: 18px; flex-wrap: wrap; }
+.route { position: relative; }
+.route svg { width: 100%; height: auto; }
+.route .dash { stroke-dasharray: 10 10; animation: flow 2.2s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -40; } }
+.route .ship { offset-path: path("M70 120 C 190 70, 300 120, 360 190 S 470 300, 520 330"); animation: sail 9s ease-in-out infinite; }
+@keyframes sail { 0% { offset-distance: 0%; } 100% { offset-distance: 100%; } }
+
+/* label strip */
+.labels { background: var(--navy); color: #fff; }
+.labels .wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+.labels div { padding: 22px 18px; border-right: 1px dashed rgba(255,255,255,.25); }
+.labels div:last-child { border-right: 0; }
+.labels small { display: block; font: 600 11.5px/1 var(--mono); color: var(--amber); letter-spacing: .1em; margin-bottom: 8px; }
+.labels b { font: 800 26px/1 var(--disp); text-transform: uppercase; }
+
+section { padding-block: 96px; }
+.kicker { font: 600 13px/1 var(--mono); color: var(--blue); letter-spacing: .1em; text-transform: uppercase; margin: 0 0 14px; display: flex; align-items: center; gap: 10px; }
+.kicker::before { content: ""; width: 26px; height: 3px; background: var(--amber); }
+h2 { font-size: clamp(46px, 6vw, 84px); }
+.lede { color: var(--mute); font-size: 19px; max-width: 58ch; margin: 16px 0 0; }
+
+/* how it works */
+.steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 50px; border: 2px solid var(--navy); background: #fff; }
+.step { padding: 28px 24px; border-right: 2px solid var(--navy); position: relative; }
+.step:last-child { border-right: 0; }
+.step .n { font: 600 13px/1 var(--mono); color: #fff; background: var(--blue); padding: 6px 9px; display: inline-block; }
+.step h3 { font-size: 30px; margin: 16px 0 8px; }
+.step p { margin: 0; color: var(--mute); font-size: 16px; }
+
+/* services */
+.svc { background: #fff; border-block: 2px solid var(--navy); }
+.grid8 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 46px; }
+.s { border: 2px solid var(--navy); padding: 24px 20px; background: var(--steel); box-shadow: 5px 5px 0 var(--blue); transition: transform .15s; }
+.s:hover { transform: translate(-2px,-2px); }
+.s svg { width: 40px; height: 40px; color: var(--blue); }
+.s h3 { font-size: 26px; margin: 14px 0 8px; }
+.s p { margin: 0; color: var(--mute); font-size: 15.5px; }
+
+/* track + quote */
+.tools { background: linear-gradient(160deg, var(--navy), #0f2a6b 60%, var(--blue-d)); color: #fff; }
+.tools .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.tools h2 { color: #fff; }
+.tools .kicker { color: var(--amber); }
+.panel { background: #fff; color: var(--ink); padding: 30px; border: 2px solid #fff; box-shadow: 8px 8px 0 var(--amber); position: relative; }
+.panel h3 { font-size: 38px; margin-bottom: 6px; }
+.panel p.note { color: var(--mute); font-size: 15px; margin: 0 0 18px; }
+.panel .barcode { position: absolute; top: 22px; right: 22px; width: 92px; height: 30px; background: repeating-linear-gradient(90deg, var(--navy) 0 2px, transparent 2px 4px, var(--navy) 4px 7px, transparent 7px 9px, var(--navy) 9px 10px, transparent 10px 13px); opacity: .8; }
+form label { display: grid; gap: 6px; font: 600 13px/1 var(--mono); color: var(--navy); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 14px; }
+form input, form select, form textarea { font: 400 17px/1.4 var(--sans); padding: 13px 14px; border: 2px solid var(--navy); background: var(--steel); color: var(--ink); width: 100%; border-radius: 0; }
+form input:focus, form select:focus, form textarea:focus { outline: none; border-color: var(--blue); background: #fff; }
+.mono { font-family: var(--mono) !important; letter-spacing: .04em; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.seg { display: grid; grid-template-columns: 1fr 1fr; gap: 0; border: 2px solid var(--navy); margin-bottom: 14px; }
+.seg label { margin: 0; padding: 14px; text-align: center; cursor: pointer; font: 700 14px/1 var(--sans); display: flex; align-items: center; justify-content: center; gap: 8px; }
+.seg input { width: auto; accent-color: var(--blue); }
+.seg label + label { border-left: 2px solid var(--navy); }
+
+/* proof */
+.proof .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.photos { display: grid; grid-template-columns: 1.2fr .8fr; gap: 14px; }
+.photos img { width: 100%; height: 100%; object-fit: cover; border: 2px solid var(--navy); }
+.photos figure { margin: 0; position: relative; }
+.photos figcaption { position: absolute; left: 0; bottom: 0; background: var(--navy); color: #fff; font: 600 11.5px/1 var(--mono); padding: 7px 9px; letter-spacing: .05em; }
+.quotes { display: grid; gap: 14px; margin-top: 26px; }
+blockquote { margin: 0; background: #fff; border: 2px solid var(--navy); border-left: 8px solid var(--blue); padding: 18px 20px; }
+blockquote p { margin: 0 0 8px; font-size: 18px; font-weight: 500; }
+blockquote cite { font: 600 12.5px/1 var(--mono); font-style: normal; color: var(--blue); }
+
+/* contact */
+.contact { background: var(--sky); border-top: 2px solid var(--navy); }
+.contact .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.info { display: grid; border: 2px solid var(--navy); background: #fff; margin-top: 24px; }
+.info div { display: flex; justify-content: space-between; gap: 14px; padding: 15px 18px; border-bottom: 1px dashed var(--line); font-weight: 600; }
+.info div:last-child { border-bottom: 0; }
+.info small { font: 500 15px/1.3 var(--mono); color: var(--mute); text-align: right; }
+.map { border: 2px solid var(--navy); box-shadow: 8px 8px 0 var(--blue); aspect-ratio: 4 / 3; background: #dde4f2; }
+.map iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+footer { background: var(--navy); color: #b9c6e6; padding-block: 36px 100px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
+footer b { font: 900 30px/1 var(--disp); color: #fff; text-transform: uppercase; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: none; background: var(--navy); padding-bottom: env(safe-area-inset-bottom, 0px); }
+.dock a { flex: 1; text-align: center; padding: 17px 8px; color: #fff; font: 700 14px/1 var(--sans); text-transform: uppercase; letter-spacing: .05em; text-decoration: none; }
+.dock a + a { background: var(--amber); color: var(--navy); }
+.rv { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s ease; }
+.rv.in { opacity: 1; transform: none; }
+
+@media (max-width: 1060px) {
+  .top nav, .trackmini { display: none; }
+  .menu-btn { display: inline-flex; }
+  .hero .wrap, .tools .wrap, .proof .wrap, .contact .wrap { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr 1fr; } .step:nth-child(2) { border-right: 0; } .step:nth-child(-n+2) { border-bottom: 2px solid var(--navy); }
+  .grid8 { grid-template-columns: 1fr 1fr; }
+  .labels .wrap { grid-template-columns: 1fr 1fr; } .labels div:nth-child(2) { border-right: 0; } .labels div:nth-child(-n+2) { border-bottom: 1px dashed rgba(255,255,255,.25); }
+}
+@media (max-width: 640px) {
+  section { padding-block: 66px; }
+  .hero .wrap { padding-block: 40px 50px; }
+  .logo b { font-size: 22px; } .logo .mark { width: 40px; height: 40px; font-size: 19px; }
+  .steps, .grid8, .row2 { grid-template-columns: 1fr; }
+  .step { border-right: 0 !important; border-bottom: 2px solid var(--navy); } .step:last-child { border-bottom: 0; }
+  .photos { grid-template-columns: 1fr; }
+  .photos figure:last-child img { aspect-ratio: 4 / 3; }
+  .panel { padding: 24px 18px; }
+  .panel .barcode { display: none; }
+  .dock { display: flex; }
+  .btn { width: calc(100% - 6px); }
+  .logo small { font-size: 9.5px; white-space: nowrap; letter-spacing: .02em; }
+  .logo small .ltd { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } .rv { opacity: 1; transform: none; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<div class="demo">Demo website made for AKT Shipments &amp; Logistics Ltd. Rates and final details to be confirmed by you.</div>
+<div class="tape" aria-hidden="true"></div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="AKT Logistics home"><span class="mark">AKT</span><span><b>AKT Logistics</b><small>SHIPMENTS &amp; LOGISTICS<span class="ltd"> LTD</span></small></span></a>
+  <nav aria-label="Sections"><a href="#how">How it works</a><a href="#services">Services</a><a href="#track">Track</a><a href="#quote">Get a quote</a><a href="#contact">Contact</a></nav>
+  <form class="trackmini" id="trackMini" aria-label="Track your goods"><input name="code" class="mono" placeholder="Tracking / shipping mark" required><button type="submit">Track</button></form>
+  <button class="menu-btn" type="button" id="menuBtn" aria-expanded="false" aria-controls="drop"><i><b></b><b></b><b></b></i>Menu</button>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drop" id="drop" aria-label="Menu">
+  <a href="#how"><span>01</span>How it works</a><a href="#services"><span>02</span>Services</a><a href="#track"><span>03</span>Track my goods</a><a href="#quote"><span>04</span>Get a quote</a><a href="#contact"><span>05</span>Contact</a>
+</nav>
+
+<div class="hero" id="top"><div class="wrap">
+  <div class="rv">
+    <span class="chip"><i></i>CHINA → GHANA · AIR &amp; SEA</span>
+    <h1>Buy in China. <span>We bring it home.</span></h1>
+    <p>Consolidation, air and sea freight, container clearance and supplier payments, handled from the factory floor in China to your door in Accra.</p>
+    <div class="ctas"><a class="btn amber" href="#quote">Get a quote</a><a class="btn white" href="#track">Track my goods</a></div>
+  </div>
+  <div class="route rv" aria-hidden="true">
+    <svg viewBox="0 0 600 420">
+      <rect x="10" y="10" width="580" height="400" fill="#fff" stroke="#0b1b3f" stroke-width="3"/>
+      <g stroke="#d5dceb" stroke-width="1"><path d="M10 110h580M10 210h580M10 310h580M160 10v400M310 10v400M460 10v400"/></g>
+      <path d="M70 120 C 190 70, 300 120, 360 190 S 470 300, 520 330" fill="none" stroke="#1546c9" stroke-width="4" class="dash"/>
+      <g transform="translate(70 120)"><circle r="12" fill="#ffb300" stroke="#0b1b3f" stroke-width="3"/></g>
+      <g transform="translate(520 330)"><circle r="12" fill="#1546c9" stroke="#0b1b3f" stroke-width="3"/></g>
+      <g font-family="IBM Plex Mono, monospace" font-weight="600" font-size="15" fill="#0b1b3f">
+        <rect x="40" y="62" width="150" height="34" fill="#0b1b3f"/><text x="52" y="85" fill="#fff">CHINA WAREHOUSE</text>
+        <rect x="430" y="352" width="140" height="34" fill="#1546c9"/><text x="446" y="375" fill="#fff">ACCRA · TEMA</text>
+        <text x="210" y="60" font-size="13" fill="#3b4558">SEA · CONSOLIDATED</text>
+        <text x="250" y="268" font-size="13" fill="#3b4558">AIR · EXPRESS</text>
+      </g>
+      <g class="ship"><rect x="-22" y="-12" width="44" height="24" fill="#ffb300" stroke="#0b1b3f" stroke-width="3"/><path d="M-14 -12v24M-4 -12v24M6 -12v24" stroke="#0b1b3f" stroke-width="2"/></g>
+    </svg>
+  </div>
+</div></div>
+
+<div class="labels"><div class="wrap">
+  <div><small>FROM</small><b>China suppliers</b></div>
+  <div><small>TO</small><b>Accra &amp; Tema</b></div>
+  <div><small>MODE</small><b>Air · Sea · Container</b></div>
+  <div><small>OPEN</small><b>8:30am – 5:30pm</b></div>
+</div></div>
+
+<section id="how"><div class="wrap">
+  <div class="rv"><p class="kicker">How it works</p><h2>Four steps. Zero stress.</h2><p class="lede">Buy from any supplier in China. We receive, check and consolidate your goods, ship them, and clear them in Ghana.</p></div>
+  <div class="steps">
+    <div class="step rv"><span class="n">STEP 01</span><h3>You buy</h3><p>Order from your supplier, or let us find and pay them for you in RMB.</p></div>
+    <div class="step rv"><span class="n">STEP 02</span><h3>We receive</h3><p>Your goods arrive at our China warehouse with your shipping mark. We can inspect and repackage.</p></div>
+    <div class="step rv"><span class="n">STEP 03</span><h3>We ship</h3><p>Consolidated by air or sea, or a full container booked for you.</p></div>
+    <div class="step rv"><span class="n">STEP 04</span><h3>You collect</h3><p>We clear your goods in Ghana and you collect in Accra. Updates on WhatsApp all the way.</p></div>
+  </div>
+</div></section>
+
+<section class="svc" id="services"><div class="wrap">
+  <div class="rv"><p class="kicker">What we do</p><h2>One partner. The whole chain.</h2></div>
+  <div class="grid8">
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h14l4-4h2v8h-2l-4-4"/><path d="M6 12l-2 6h4l3-6"/></svg><h3>Air shipping</h3><p>Faster delivery for urgent and lighter goods.</p></div>
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17h18l-2 4H5z"/><path d="M6 17V9h12v8M9 9V5h6v4"/></svg><h3>Sea shipping</h3><p>Affordable consolidated sea freight for bigger orders.</p></div>
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="11"/><path d="M6 7v11M10 7v11M14 7v11M18 7v11"/></svg><h3>Container booking</h3><p>Full containers booked and managed for you.</p></div>
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><h3>Container clearance</h3><p>Customs clearance at the port so your goods move.</p></div>
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l3 12h11l2-8H6"/></svg><h3>Procurement</h3><p>We source products and pay suppliers on your behalf.</p></div>
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M7 15h3"/></svg><h3>RMB payments</h3><p>Pay Chinese suppliers in RMB, simply and safely.</p></div>
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5M8 11h6M11 8v6"/></svg><h3>Factory inspections</h3><p>We check goods and suppliers before you pay or ship.</p></div>
+    <div class="s rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg><h3>Repackaging</h3><p>Safer, tidier packing so your goods arrive in good shape.</p></div>
+  </div>
+</div></section>
+
+<section class="tools" id="track"><div class="wrap">
+  <div class="panel rv" id="trackPanel">
+    <span class="barcode" aria-hidden="true"></span>
+    <p class="kicker">Where are my goods?</p>
+    <h3>Track my goods</h3>
+    <p class="note">Enter your tracking number or shipping mark. We'll reply on WhatsApp with your latest status.</p>
+    <form id="trackForm">
+      <label>Tracking number / shipping mark<input name="code" class="mono" required placeholder="e.g. AKT-123 or your mark"></label>
+      <div class="row2"><label>Your name<input name="name" autocomplete="name" required></label><label>Shipped by<select name="mode"><option>Sea</option><option>Air</option><option>Not sure</option></select></label></div>
+      <button class="btn" type="submit">Get my status on WhatsApp</button>
+    </form>
+  </div>
+  <div class="panel rv" id="quote">
+    <span class="barcode" aria-hidden="true"></span>
+    <p class="kicker">Get a quote</p>
+    <h3>Ship with AKT</h3>
+    <p class="note">Tell us what you're bringing in. We'll reply with the rate and the next shipping date.</p>
+    <form id="quoteForm">
+      <div class="seg" role="radiogroup" aria-label="Shipping mode"><label><input type="radio" name="mode" value="Sea" checked> Sea</label><label><input type="radio" name="mode" value="Air"> Air</label></div>
+      <label>What are you shipping?<input name="goods" required placeholder="e.g. hair, phones, furniture, machines"></label>
+      <div class="row2"><label>Approx. weight / CBM<input name="size" placeholder="e.g. 50kg or 2 CBM"></label><label>Need help paying the supplier?<select name="pay"><option>No</option><option>Yes, RMB payment</option><option>Yes, find a supplier too</option></select></label></div>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <button class="btn amber" type="submit">Send quote request</button>
+    </form>
+  </div>
+</div></section>
+
+<section class="proof"><div class="wrap">
+  <div class="photos rv">
+    <figure><img src="img/unload.webp" alt="AKT team unloading consolidated shipments from a truck" loading="lazy"><figcaption>OFFLOADING · ACCRA</figcaption></figure>
+    <figure><img src="img/truck.webp" alt="AKT staff handling boxes from a container truck" loading="lazy" style="object-position:50% 40%"><figcaption>HANDS ON EVERY BOX</figcaption></figure>
+  </div>
+  <div class="rv">
+    <p class="kicker">Our customers</p>
+    <h2>Trusted for China imports.</h2>
+    <div class="quotes">
+      <blockquote><p>"Solid shipping company for your China to Ghana importation."</p><cite>GOOGLE REVIEW · ★★★★★</cite></blockquote>
+      <blockquote><p>"Their services are very good. Will always use them for all my shipping from China to GH."</p><cite>GOOGLE REVIEW · ★★★★★</cite></blockquote>
+      <blockquote><p>"Affordable and reliable. Their customer service is top notch."</p><cite>GOOGLE REVIEW · ★★★★★</cite></blockquote>
+    </div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="rv">
+    <p class="kicker">Visit or message us</p>
+    <h2>Talk to AKT.</h2>
+    <div class="info">
+      <div>WhatsApp &amp; calls <small>024 988 3479</small></div>
+      <div>Open <small>8:30am – 5:30pm</small></div>
+      <div>Office <small>Near ICGC Potter's Temple, Accra</small></div>
+    </div>
+    <div class="ctas" style="margin-top:22px"><a class="btn" href="https://wa.me/233249883479" target="_blank" rel="noopener">WhatsApp us</a><a class="btn white" href="https://www.google.com/maps/search/?api=1&query=AKT%20SHIPMENTS%20AND%20LOGISTICS%20LIMITED%20Accra" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+  <div class="map rv"><iframe title="Map: AKT Shipments and Logistics, Accra" src="https://www.google.com/maps?q=AKT+SHIPMENTS+AND+LOGISTICS+LIMITED,+Accra&ll=5.6363479,-0.2615892&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</div></section>
+
+<footer><div class="wrap"><b>AKT Logistics</b><span>AKT Shipments &amp; Logistics Ltd · China → Ghana · 024 988 3479</span></div></footer>
+<div class="dock"><a href="#track">Track goods</a><a href="#quote">Get a quote</a></div>
+
+<script>
+(() => {
+  const WA = '233249883479';
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .1 }) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+  // drop-down menu under the header
+  const btn = document.getElementById('menuBtn'), drop = document.getElementById('drop'), scrim = document.getElementById('scrim'), head = document.querySelector('header.top');
+  const close = () => { drop.classList.remove('open'); scrim.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
+  btn.onclick = () => { const o = !drop.classList.contains('open'); drop.style.top = head.getBoundingClientRect().bottom + 'px'; drop.classList.toggle('open', o); scrim.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); };
+  scrim.onclick = close; drop.querySelectorAll('a').forEach(a => a.onclick = close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+
+  const send = m => window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(m), '_blank', 'noopener');
+  document.getElementById('trackMini').addEventListener('submit', e => { e.preventDefault(); const c = e.target.code.value; const f = document.getElementById('trackForm'); f.code.value = c; document.getElementById('track').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => f.name.focus(), 500); });
+  document.getElementById('trackForm').addEventListener('submit', e => {
+    e.preventDefault(); const f = e.target;
+    send('Hello AKT Logistics! Please give me an update on my goods.\n\nTracking / shipping mark: ' + f.code.value + '\nShipped by: ' + f.mode.value + '\nName: ' + f.name.value + '\n\nThank you!');
+  });
+  document.getElementById('quoteForm').addEventListener('submit', e => {
+    e.preventDefault(); const f = e.target;
+    send('Hello AKT Logistics! I would like a shipping quote.\n\nMode: ' + f.mode.value + '\nGoods: ' + f.goods.value + (f.size.value ? '\nApprox. size: ' + f.size.value : '') + '\nSupplier payment help: ' + f.pay.value + '\nName: ' + f.name.value + '\n\nPlease send the rate and next shipping date. Thank you!');
+  });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/aktshipments-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
